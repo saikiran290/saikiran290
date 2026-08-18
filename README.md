@@ -75,7 +75,7 @@ Real-time text and email classification app with automated summarization.
 | :-- | :-- |
 | **Stack** | React.js &middot; Express.js &middot; Naive Bayes &middot; Hugging Face Transformers |
 | **Impact** | 94.5% spam detection accuracy + abstractive text summarization |
-| **Repo** | [View on GitHub](https://github.com/saikiran290) |
+| **Repo** | [View on GitHub](https://github.com/saikiran290/mini_project) |
 
 Built the full-stack pipeline: React frontend, Express backend, and the ML classification layer.
 
