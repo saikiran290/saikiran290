@@ -15,12 +15,14 @@
 ![Location](https://img.shields.io/badge/Location-Rajam%2C%20Andhra%20Pradesh%2C%20India-0A0E27?style=flat-square&logo=googlemaps&logoColor=00D9FF&labelColor=0A0E27)
 
 </div>
+
 <div align="center">
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A0E27?style=for-the-badge&logo=vercel&logoColor=00D9FF&labelColor=0A0E27)](https://new-portfolio-pi-ashen.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A0E27?style=for-the-badge&logo=linkedin&logoColor=00D9FF&labelColor=0A0E27)](https://linkedin.com/in/saikiran-potnuru)
 [![Email](https://img.shields.io/badge/Email-Reach%20Out-0A0E27?style=for-the-badge&logo=gmail&logoColor=FF9900&labelColor=0A0E27)](mailto:saipotnuru257@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-saikiran290-0A0E27?style=for-the-badge&logo=github&logoColor=00D9FF&labelColor=0A0E27)](https://github.com/saikiran290)
- 
+
 </div>
 
 <br>
@@ -74,7 +76,7 @@ Real-time text and email classification app with automated summarization.
 | :-- | :-- |
 | **Stack** | React.js &middot; Express.js &middot; Naive Bayes &middot; Hugging Face Transformers |
 | **Impact** | 94.5% spam detection accuracy + abstractive text summarization |
-| **Repo** | [View on GitHub](https://github.com/saikiran290/mini_project) |
+| **Repo** | [View on GitHub](https://github.com/saikiran290) |
 
 Built the full-stack pipeline: React frontend, Express backend, and the ML classification layer.
 
@@ -180,6 +182,7 @@ open_to:
 
 **Let's connect — always open to interesting problems.**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A0E27?style=for-the-badge&logo=vercel&logoColor=00D9FF&labelColor=0A0E27)](https://new-portfolio-pi-ashen.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0E27?style=for-the-badge&logo=linkedin&logoColor=00D9FF&labelColor=0A0E27)](https://linkedin.com/in/saikiran-potnuru)
 [![Gmail](https://img.shields.io/badge/Gmail-0A0E27?style=for-the-badge&logo=gmail&logoColor=FF9900&labelColor=0A0E27)](mailto:saipotnuru257@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-0A0E27?style=for-the-badge&logo=github&logoColor=00D9FF&labelColor=0A0E27)](https://github.com/saikiran290)
