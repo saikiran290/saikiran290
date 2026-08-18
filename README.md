@@ -165,8 +165,7 @@ Automated incident ticket assignment application built on the ServiceNow platfor
 
 ```yaml
 learning:
-  - Advanced AWS architecture patterns
-  - System design for scalable web apps
+  - Data Structures & Algorithms in Java
 
 building:
   - Side projects combining MERN + cloud automation
